@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=220&section=header&text=Abdullahi%20Farah&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Cape%20Town,%20South%20Africa&descAlignY=56&descSize=17" width="100%" alt="Abdullahi Farah — Full-Stack Developer"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Application+Development+Diploma+%40+CPUT;Spring+Boot+backends+%26+React+frontends;Building+PracticeFlow+%26+CampusTrade&font=Fira+Code&center=true&width=540&height=45&color=06B6D4&vCenter=true&size=21" alt="Developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Application+Development+Diploma+%40+CPUT;Spring+Boot+backends+%26+React+frontends;Built+PracticeFlow+%26+CampusTrade&font=Fira+Code&center=true&width=540&height=45&color=06B6D4&vCenter=true&size=21" alt="Developer introduction" />
 </a>
 
 <br/>
