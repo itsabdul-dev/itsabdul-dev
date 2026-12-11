@@ -137,7 +137,11 @@ A front-end storefront with a product catalogue and cart UI. Personal project, n
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsabdul-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity"/>
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsabdul-dev&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub contribution activity"
+  />
 </div>
 
 <br/>
