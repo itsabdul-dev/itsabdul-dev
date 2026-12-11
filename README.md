@@ -137,11 +137,14 @@ A front-end storefront with a product catalogue and cart UI. Personal project, n
 </div>
 
 <div align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsabdul-dev&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub contribution activity"
-  />
+  <h3>Contributions Over the Last Year</h3>
+  <a href="https://github.com/itsabdul-dev">
+    <img
+      src="https://ghchart.rshah.org/6366f1/itsabdul-dev"
+      width="100%"
+      alt="Abdullahi Farah's GitHub contributions over the last year"
+    />
+  </a>
 </div>
 
 <br/>
